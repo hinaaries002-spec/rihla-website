@@ -1,0 +1,19 @@
+/* HERO HEAD CLEARANCE (tablet + desktop) */
+@media (min-width: 701px) {
+  .hero .hero-bg { top: 120px; height: calc(100% - 120px); object-position: center top; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%); mask-image: linear-gradient(to bottom, transparent 0, #000 8%); }
+}
+
+/* SWAYING LAVENDER */
+.lavender { position: absolute; inset: 0; z-index: 12; pointer-events: none; overflow: hidden; }
+.sprig { position: absolute; bottom: -8px; transform-origin: 50% 100%; animation: lavSway var(--sway, 7s) ease-in-out infinite alternate; animation-delay: var(--d, 0s); filter: drop-shadow(0 0 5px rgba(245, 210, 255, .65)) drop-shadow(0 0 14px rgba(200, 140, 235, .45)); opacity: .92; }
+.sprig svg { display: block; width: 100%; height: auto; overflow: visible; }
+.sprig .bud { animation: budGlow var(--glow, 4s) ease-in-out infinite alternate; animation-delay: var(--d, 0s); }
+@keyframes lavSway {
+  0% { transform: rotate(-2.6deg); }
+  50% { transform: rotate(.6deg); }
+  100% { transform: rotate(3deg); }
+}
+@keyframes budGlow { 0% { opacity: .72; } 100% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) {
+  .sprig, .sprig .bud { animation: none; }
+}
