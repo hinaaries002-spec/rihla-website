@@ -2,839 +2,224 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-
-<title>RIHLA — Birth By Fitrah</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-<style>
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-
-html{
-scroll-behavior:smooth;
-}
-
-body{
-font-family:'Manrope',sans-serif;
-overflow-x:hidden;
-background:#F6EFF8;
-color:#6F4E8B;
-}
-
-/* HERO */
-
-.hero{
-position:relative;
-height:115vh;
-overflow:hidden;
-background:#D8C3E6;
-}
-
-/* HERO IMAGE */
-
-.hero-bg{
-position:absolute;
-top:0;
-left:0;
-width:100%;
-height:100%;
-
-object-fit:cover;
-object-position:center top;
-}
-
-/* OVERLAY */
-
-.hero-overlay{
-position:absolute;
-inset:0;
-
-background:
-linear-gradient(
-180deg,
-rgba(255,255,255,.02),
-rgba(120,80,150,.08)
-);
-
-pointer-events:none;
-}
-
-/* HERO TAGLINE */
-
-.hero-tagline{
-position:absolute !important;
-
-left:170px !important;
-
-top:540px !important;
-
-font-size:1.15rem !important;
-
-letter-spacing:.38em !important;
-
-text-transform:uppercase;
-
-color:rgba(255,255,255,.96);
-
-font-weight:600;
-
-z-index:999;
-
-text-shadow:0 2px 12px rgba(255,255,255,.18);
-}
-
-/* NAVBAR */
-
-.floating-nav{
-position:absolute;
-
-top:18px;
-left:50%;
-
-transform:translateX(-50%);
-
-width:calc(100% - 80px);
-
-display:flex;
-align-items:center;
-justify-content:space-between;
-
-padding:18px 34px;
-
-border-radius:32px;
-
-background:rgba(255,255,255,.10);
-
-backdrop-filter:blur(18px);
--webkit-backdrop-filter:blur(18px);
-
-border:1px solid rgba(255,255,255,.14);
-
-z-index:100;
-}
-
-/* NAV LEFT */
-
-.nav-left{
-display:flex;
-align-items:center;
-gap:18px;
-}
-
-/* LOGO */
-
-.logo-circle{
-width:46px;
-height:46px;
-
-border-radius:50%;
-
-display:grid;
-place-items:center;
-
-border:1px solid rgba(255,255,255,.26);
-
-font-family:'Cormorant Garamond',serif;
-font-size:1.4rem;
-
-color:white;
-}
-
-.logo-text h3{
-font-family:'Cormorant Garamond',serif;
-font-size:2rem;
-font-weight:600;
-letter-spacing:.14em;
-color:white;
-}
-
-.logo-text p{
-font-size:.72rem;
-letter-spacing:.24em;
-color:rgba(255,255,255,.84);
-margin-top:2px;
-}
-
-/* NAV LINKS */
-
-.nav-links{
-display:flex;
-gap:44px;
-}
-
-.nav-links a{
-text-decoration:none;
-color:white;
-
-font-size:.95rem;
-font-weight:500;
-
-opacity:.92;
-
-transition:.3s;
-}
-
-.nav-links a:hover{
-opacity:1;
-transform:translateY(-2px);
-}
-
-/* MENU BUTTON */
-
-.menu-toggle{
-display:none;
-}
-
-/* SECTIONS */
-
-.container{
-width:min(1280px, calc(100% - 40px));
-margin:auto;
-}
-
-.section{
-padding:120px 0;
-}
-
-.section-kicker{
-font-size:.78rem;
-letter-spacing:.24em;
-text-transform:uppercase;
-color:#9B79B7;
-margin-bottom:18px;
-}
-
-.section-title{
-font-family:'Cormorant Garamond',serif;
-font-size:clamp(3rem,4vw,5rem);
-line-height:1.08;
-font-weight:500;
-margin-bottom:60px;
-color:#6F4E8B;
-}
-
-/* SERVICES */
-
-.services-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:28px;
-}
-
-.service-card{
-background:rgba(255,255,255,.52);
-
-border:1px solid rgba(255,255,255,.4);
-
-backdrop-filter:blur(18px);
-
-border-radius:34px;
-
-padding:42px;
-
-transition:.4s;
-}
-
-.service-card:hover{
-transform:translateY(-8px);
-}
-
-.service-card h3{
-font-family:'Cormorant Garamond',serif;
-font-size:2rem;
-margin-bottom:14px;
-}
-
-.service-card p{
-line-height:1.9;
-color:#7E6694;
-}
-
-/* ABOUT */
-
-.about-centered{
-max-width:900px;
-margin:auto;
-text-align:center;
-}
-
-.about-centered h2{
-font-family:'Cormorant Garamond',serif;
-
-font-size:clamp(3rem,4vw,5rem);
-
-line-height:1.08;
-
-margin-bottom:32px;
-
-color:#6F4E8B;
-}
-
-.about-centered p{
-font-size:1.05rem;
-
-line-height:2;
-
-color:#7E6694;
-
-margin-bottom:24px;
-}
-
-/* BUTTON */
-
-.primary-btn{
-display:inline-block;
-
-padding:18px 38px;
-
-border-radius:999px;
-
-background:#E9D5F7;
-
-color:#6F4E8B;
-
-font-weight:700;
-
-text-decoration:none;
-
-transition:.3s;
-
-margin-top:20px;
-}
-
-.primary-btn:hover{
-transform:translateY(-2px);
-}
-
-/* TESTIMONIALS */
-
-.testimonials-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:24px;
-}
-
-.testimonial-card{
-background:rgba(255,255,255,.5);
-
-border:1px solid rgba(255,255,255,.35);
-
-backdrop-filter:blur(16px);
-
-border-radius:34px;
-
-padding:40px;
-}
-
-.testimonial-card p{
-font-family:'Cormorant Garamond',serif;
-font-size:1.6rem;
-line-height:1.5;
-}
-
-.testimonial-name{
-margin-top:24px;
-
-font-size:.78rem;
-
-letter-spacing:.2em;
-
-text-transform:uppercase;
-
-color:#9B79B7;
-}
-
-/* CONTACT */
-
-.contact-box{
-text-align:center;
-
-padding:100px 40px;
-
-background:rgba(255,255,255,.45);
-
-border-radius:44px;
-
-border:1px solid rgba(255,255,255,.35);
-
-backdrop-filter:blur(16px);
-}
-
-.contact-box h2{
-font-family:'Cormorant Garamond',serif;
-font-size:clamp(3rem,4vw,5rem);
-line-height:1.08;
-margin-bottom:20px;
-}
-
-.contact-box p{
-margin-bottom:36px;
-color:#7E6694;
-}
-
-/* FOOTER */
-
-.footer{
-padding:70px 0;
-}
-
-.footer-inner{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:20px;
-}
-
-.footer h3{
-font-family:'Cormorant Garamond',serif;
-font-size:2rem;
-}
-
-.footer p,
-.footer a{
-text-decoration:none;
-color:#7E6694;
-}
-
-/* WHATSAPP */
-
-.whatsapp{
-position:fixed;
-
-right:24px;
-bottom:24px;
-
-width:68px;
-height:68px;
-
-border-radius:50%;
-
-background:#25D366;
-
-display:grid;
-place-items:center;
-
-font-size:1.6rem;
-
-color:white;
-
-text-decoration:none;
-
-z-index:999;
-
-box-shadow:0 10px 30px rgba(37,211,102,.35);
-}
-
-/* MOBILE */
-
-@media(max-width:980px){
-
-.hero{
-height:100vh;
-}
-
-/* MOBILE HERO IMAGE */
-
-.hero-bg{
-object-fit:cover;
-
-/* MOBILE IMAGE ALIGNMENT */
-
-object-position:58% center;
-}
-
-/* MOBILE TAGLINE */
-
-.hero-tagline{
-
-left:52px !important;
-
-top:58% !important;
-
-font-size:.82rem !important;
-
-letter-spacing:.22em !important;
-}
-
-/* MOBILE NAVBAR */
-
-.floating-nav{
-
-width:calc(100% - 20px);
-
-padding:14px 18px;
-
-top:10px;
-
-border-radius:24px;
-}
-
-/* HAMBURGER */
-
-.menu-toggle{
-display:block;
-
-font-size:1.8rem;
-
-color:white;
-
-cursor:pointer;
-}
-
-/* MOBILE DROPDOWN */
-
-.nav-links{
-
-display:none;
-
-position:absolute;
-
-top:90px;
-right:18px;
-
-flex-direction:column;
-
-gap:16px;
-
-background:rgba(255,255,255,.14);
-
-backdrop-filter:blur(18px);
-
-padding:20px;
-
-border-radius:22px;
-
-border:1px solid rgba(255,255,255,.14);
-}
-
-/* ACTIVE MENU */
-
-.nav-links.active{
-display:flex;
-}
-
-.nav-links a{
-font-size:.95rem;
-}
-
-/* LOGO */
-
-.logo-text h3{
-font-size:1.4rem;
-}
-
-.logo-text p{
-font-size:.58rem;
-}
-
-/* MOBILE SECTIONS */
-
-.services-grid,
-.testimonials-grid{
-grid-template-columns:1fr;
-}
-
-.section{
-padding:90px 0;
-}
-
-.section-title{
-font-size:2.6rem;
-}
-
-.contact-box{
-padding:70px 24px;
-}
-
-.footer-inner{
-flex-direction:column;
-text-align:center;
-}
-
-.about-centered p{
-font-size:1rem;
-line-height:1.9;
-}
-
-}
-
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Rihla Within & Beyond offers luxury doula care across the UAE, supporting mothers through pregnancy, birth, and postpartum with calm, faith-centered care." />
+<title>Rihla Within & Beyond — Luxury Doula Care</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
 
-<!-- HERO -->
-
 <section class="hero">
+  <img class="hero-bg" src="https://i.postimg.cc/W4tG6gs5/Chat-GPT-Image-May-16-2026-07-53-00-PM.png" alt="Rihla Within & Beyond hero image" />
+  <div class="hero-overlay"></div>
+  <div class="fireflies" id="fireflies" aria-hidden="true"></div>
 
-<img
-class="hero-bg"
-src="https://i.postimg.cc/ZKy40FCR/Chat-GPT-Image-May-16-2026-11-38-57-PM.png"
-alt="RIHLA Hero"
-/>
+  <nav class="floating-nav" aria-label="Primary">
+    <div class="nav-left">
+      <div class="logo-circle">R</div>
+      <div class="logo-text">
+        <h3>RIHLA</h3>
+        <p>WITHIN &amp; BEYOND</p>
+      </div>
+    </div>
 
-<div class="hero-overlay"></div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
 
-<div class="hero-tagline">
-BIRTH BY FITRAH
-</div>
+    <a class="book-btn" href="#contact">Book</a>
 
-<!-- NAVBAR -->
+    <button class="menu-toggle" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
 
-<nav class="floating-nav">
+    <div class="mobile-nav" id="mobileMenu">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-<div class="nav-left">
-
-<div class="logo-circle">
-R
-</div>
-
-<div class="logo-text">
-<h3>RIHLA</h3>
-<p>SUPPORT • NURTURE • EMPOWER</p>
-</div>
-
-</div>
-
-<!-- MOBILE MENU -->
-
-<div class="menu-toggle" onclick="toggleMenu()">
-☰
-</div>
-
-<!-- NAV LINKS -->
-
-<div class="nav-links" id="mobileMenu">
-
-<a href="#about">About</a>
-<a href="#services">Services</a>
-<a href="#testimonials">Testimonials</a>
-<a href="#contact">Contact</a>
-
-</div>
-
-</nav>
-
+  <div class="hero-content">
+    <div class="arabic-title">رحلة</div>
+    <div class="hero-tagline">Rihla Within &amp; Beyond — Birth by Fitrah.</div>
+    <div class="hero-buttons">
+      <a class="primary-btn" href="#contact">Book Consultation</a>
+      <a class="outline-btn" href="#about">Learn More</a>
+    </div>
+  </div>
 </section>
-
-<!-- SERVICES -->
 
 <section class="section" id="services">
+  <div class="container">
+    <div class="section-kicker" data-aos="fade-up">Services</div>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Support designed around your journey.</h2>
 
-<div class="container">
-
-<div class="section-kicker">
-Services
-</div>
-
-<h2 class="section-title">
-Support designed around your motherhood journey.
-</h2>
-
-<div class="services-grid">
-
-<div class="service-card">
-<h3>Pregnancy Support</h3>
-<p>
-Emotional guidance, birth preparation,
-and nurturing support throughout pregnancy.
-</p>
-</div>
-
-<div class="service-card">
-<h3>Birth Support</h3>
-<p>
-Continuous calming support during labor and delivery,
-creating a grounded birth experience.
-</p>
-</div>
-
-<div class="service-card">
-<h3>Postpartum Care</h3>
-<p>
-Gentle postpartum recovery support,
-care, reassurance, and family guidance.
-</p>
-</div>
-
-</div>
-
-</div>
-
+    <div class="services-grid">
+      <div class="service-card" data-aos="fade-up">
+        <h3>Pregnancy Support</h3>
+        <p>Emotional guidance, birth preparation, and nurturing support throughout pregnancy.</p>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="120">
+        <h3>Birth Support</h3>
+        <p>Continuous calming presence and practical support during labor and delivery.</p>
+      </div>
+      <div class="service-card" data-aos="fade-up" data-aos-delay="240">
+        <h3>Postpartum Care</h3>
+        <p>Gentle recovery support, reassurance, and nurturing care after birth.</p>
+      </div>
+    </div>
+  </div>
 </section>
-
-<!-- ABOUT -->
 
 <section class="section" id="about">
+  <div class="container about-grid">
+    <div class="about-image" data-aos="fade-right">
+      <img src="https://i.postimg.cc/YOUR-ABOUT.jpg" alt="Minaaz, doula at Rihla Within & Beyond" />
+    </div>
 
-<div class="container">
-
-<div class="about-centered">
-
-<div class="section-kicker">
-About
-</div>
-
-<h2>
-A calm and nurturing space for mothers.
-</h2>
-
-<p>
-Minaaz is an Amani Birth Doula, Advanced Amani Teacher, and Certified Advanced Doula serving families across the UAE since 2016.
-</p>
-
-<p>
-She has supported over 90 families and welcomed approximately 96 babies, including twin births.
-</p>
-
-<p>
-Her experience includes supporting natural births, VBAC births, cesarean births, breech births, water births, and postpartum recovery.
-</p>
-
-<a
-class="primary-btn"
-href="https://calendly.com/"
-target="_blank">
-Book Consultation
-</a>
-
-</div>
-
-</div>
-
+    <div class="about-content" data-aos="fade-left">
+      <div class="section-kicker">About Me</div>
+      <h2>A calm and nurturing space for mothers.</h2>
+      <p>Minaaz is an Amani Birth Doula, Advanced Amani Teacher, and Certified Advanced Doula serving families across the UAE since 2016, including Dubai, Sharjah, Ajman, and Ras Al Khaimah.</p>
+      <p>By the grace of Allah, she has supported over 90 families and welcomed approximately 100 babies, including twins. She has been teaching the AMANI Birth Course since 2017 and is also a Silver Category Peer Breastfeeding Counselor certified by the Supreme Council of Family Affairs, Sharjah.</p>
+      <p>Her experience includes natural births, water births, cesarean births, VBAC and VBAC2 births, preterm and twin births, natural breech births, and pregnancies with preeclampsia and gestational diabetes. Her work is rooted in compassion, continuous learning, and trust in Allah’s decree.</p>
+      <a class="primary-btn" href="https://calendly.com/YOUR-LINK" target="_blank" rel="noopener noreferrer">Book Consultation</a>
+    </div>
+  </div>
 </section>
-
-<!-- TESTIMONIALS -->
 
 <section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-kicker" data-aos="fade-up">Testimonials</div>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Words from mothers.</h2>
 
-<div class="container">
-
-<div class="section-kicker">
-Testimonials
-</div>
-
-<h2 class="section-title">
-Words from mothers.
-</h2>
-
-<div class="testimonials-grid">
-
-<div class="testimonial-card">
-<p>
-“Add your future testimonial here.”
-</p>
-
-<div class="testimonial-name">
-Client Placeholder
-</div>
-</div>
-
-<div class="testimonial-card">
-<p>
-“Beautiful support and calming guidance.”
-</p>
-
-<div class="testimonial-name">
-Client Placeholder
-</div>
-</div>
-
-<div class="testimonial-card">
-<p>
-“Everything felt nurturing and emotionally supportive.”
-</p>
-
-<div class="testimonial-name">
-Client Placeholder
-</div>
-</div>
-
-</div>
-
-</div>
-
+    <div class="testimonials-grid">
+      <div class="testimonial-card" data-aos="fade-up">
+        <p>“Add your future client testimonial here.”</p>
+        <div class="testimonial-name">Client Name</div>
+      </div>
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="120">
+        <p>“Beautiful support and calming guidance.”</p>
+        <div class="testimonial-name">Client Name</div>
+      </div>
+      <div class="testimonial-card" data-aos="fade-up" data-aos-delay="240">
+        <p>“Everything felt nurturing and emotionally supportive.”</p>
+        <div class="testimonial-name">Client Name</div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- CONTACT -->
+<section class="section" id="faq">
+  <div class="container faq-wrap">
+    <div class="section-kicker" data-aos="fade-up">FAQ</div>
+    <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Questions, answered gently.</h2>
+
+    <div class="faq-list">
+
+      <div class="faq-item" data-aos="fade-up">
+        <h3>
+          <button class="faq-question" id="faq-q1" aria-expanded="false" aria-controls="faq-a1">
+            <span>What does a doula do?</span>
+            <i class="faq-icon" aria-hidden="true"></i>
+          </button>
+        </h3>
+        <div class="faq-answer" id="faq-a1" role="region" aria-labelledby="faq-q1">
+          <div class="faq-answer-inner">
+            <p>A doula offers continuous emotional, physical, and informational support before, during, and after birth. She does not replace your medical team; she helps you feel calm, informed, and cared for.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-aos="fade-up" data-aos-delay="80">
+        <h3>
+          <button class="faq-question" id="faq-q2" aria-expanded="false" aria-controls="faq-a2">
+            <span>Which areas do you serve?</span>
+            <i class="faq-icon" aria-hidden="true"></i>
+          </button>
+        </h3>
+        <div class="faq-answer" id="faq-a2" role="region" aria-labelledby="faq-q2">
+          <div class="faq-answer-inner">
+            <p>Support is available across the UAE, including Dubai, Sharjah, Ajman, and Ras Al Khaimah, with consultations online or in person.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-aos="fade-up" data-aos-delay="160">
+        <h3>
+          <button class="faq-question" id="faq-q3" aria-expanded="false" aria-controls="faq-a3">
+            <span>When should I book a consultation?</span>
+            <i class="faq-icon" aria-hidden="true"></i>
+          </button>
+        </h3>
+        <div class="faq-answer" id="faq-a3" role="region" aria-labelledby="faq-q3">
+          <div class="faq-answer-inner">
+            <p>As early as you like. Many mothers reach out in the second trimester, but you are welcome to book at any point in pregnancy.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="faq-item" data-aos="fade-up" data-aos-delay="240">
+        <h3>
+          <button class="faq-question" id="faq-q4" aria-expanded="false" aria-controls="faq-a4">
+            <span>Do you support cesarean births and VBAC?</span>
+            <i class="faq-icon" aria-hidden="true"></i>
+          </button>
+        </h3>
+        <div class="faq-answer" id="faq-a4" role="region" aria-labelledby="faq-q4">
+          <div class="faq-answer-inner">
+            <p>Yes. Support includes natural, water, cesarean, VBAC and VBAC2, preterm, twin, and breech births, as well as pregnancies with conditions such as preeclampsia and gestational diabetes.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
 <section class="section" id="contact">
-
-<div class="container">
-
-<div class="contact-box">
-
-<h2>
-Begin your motherhood journey with calm support.
-</h2>
-
-<p>
-Available for online and in-person consultations.
-</p>
-
-<a
-class="primary-btn"
-href="https://calendly.com/"
-target="_blank">
-Book Consultation
-</a>
-
-</div>
-
-</div>
-
+  <div class="container">
+    <div class="contact-box" data-aos="zoom-in-up">
+      <h2>Begin your motherhood journey with calm support.</h2>
+      <p>Available for consultations online and in person across the UAE.</p>
+      <div class="hero-buttons center">
+        <a class="primary-btn" href="https://calendly.com/YOUR-LINK" target="_blank" rel="noopener noreferrer">Book Consultation</a>
+        <a class="outline-btn" href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- FOOTER -->
-
 <footer class="footer">
-
-<div class="container footer-inner">
-
-<div>
-<h3>RIHLA</h3>
-<p>Support • Nurture • Empower</p>
-</div>
-
-<div style="display:flex;gap:24px;flex-wrap:wrap">
-<a href="#">Instagram</a>
-<a href="#">WhatsApp</a>
-<a href="#">Email</a>
-</div>
-
-</div>
-
+  <div class="container footer-inner">
+    <div>
+      <h3>Rihla Within &amp; Beyond</h3>
+      <p>Support • Nurture • Empower</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://instagram.com/YOURHANDLE" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="mailto:youremail@example.com">Email</a>
+    </div>
+  </div>
 </footer>
 
-<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">✦</a>
 
-<a class="whatsapp" href="#">
-✦
-</a>
-
-<!-- MOBILE MENU SCRIPT -->
-
-<script>
-
-function toggleMenu(){
-
-document
-.getElementById("mobileMenu")
-.classList
-.toggle("active");
-
-}
-
-</script>
-
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
