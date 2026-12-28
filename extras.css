@@ -1,6 +1,6 @@
 /* HERO HEAD CLEARANCE (tablet + desktop) */
 @media (min-width: 701px) {
-  .hero .hero-bg { top: 120px; height: calc(100% - 120px); object-position: center top; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%); mask-image: linear-gradient(to bottom, transparent 0, #000 8%); }
+  .hero .hero-bg { top: 150px; height: calc(100% - 150px); object-position: center top; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%); mask-image: linear-gradient(to bottom, transparent 0, #000 8%); }
 }
 
 /* SWAYING LAVENDER */
