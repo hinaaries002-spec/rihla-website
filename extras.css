@@ -1,3 +1,19 @@
+/* NAVBAR: SLIM, TRANSPARENT, CENTRED, NO LOGO / BOOK */
+.hero .nav-left, .hero .book-btn { display: none !important; }
+.hero .floating-nav { width: auto; max-width: calc(100% - 24px); justify-content: center; }
+
+@media (min-width: 981px) {
+  .hero .floating-nav { top: 18px; padding: 10px 30px; border-radius: 999px; background: rgba(255, 255, 255, .06); border: 1px solid rgba(255, 255, 255, .16); box-shadow: none; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); }
+  .hero .nav-links { gap: 30px; }
+  .hero .nav-links a { font-size: .88rem; letter-spacing: .04em; text-shadow: 0 1px 10px rgba(80, 40, 110, .35); }
+}
+
+@media (max-width: 980px) {
+  .hero .floating-nav { left: auto; right: 14px; top: 14px; transform: none; width: auto; padding: 0; background: none; border: 0; box-shadow: none; backdrop-filter: none; -webkit-backdrop-filter: none; border-radius: 0; }
+  .hero .menu-toggle { width: 44px; height: 44px; background: rgba(255, 255, 255, .14); border: 1px solid rgba(255, 255, 255, .3); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+  .hero .mobile-nav { top: 54px; right: 0; left: auto; margin: 0; width: min(240px, calc(100vw - 28px)); }
+}
+
 /* HERO: FULL FIGURE + TIGHT HEAD GAP (tablet + desktop) */
 @media (min-width: 701px) {
   .hero { height: 56.25vw; min-height: 100vh; }
