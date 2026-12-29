@@ -4,6 +4,19 @@
   .hero .hero-bg { top: 0; height: 100%; object-fit: cover; object-position: 68% top; -webkit-mask-image: none; mask-image: none; }
 }
 
+/* HERO: COMPACT TEXT BLOCK (phones) */
+@media (max-width: 700px) {
+  .hero .hero-content { top: 92px; }
+  .hero .arabic-title { font-size: 5rem; margin-bottom: 4px; }
+  .hero .hero-tagline { max-width: none; font-size: .92rem; margin: 0 auto 16px; white-space: nowrap; }
+  .hero .hero-buttons a { padding: 12px 18px; font-size: .85rem; }
+}
+@media (max-width: 380px) {
+  .hero .arabic-title { font-size: 4.4rem; }
+  .hero .hero-tagline { font-size: .8rem; }
+  .hero .hero-buttons a { padding: 11px 14px; font-size: .8rem; }
+}
+
 /* SWAYING LAVENDER */
 .lavender { position: absolute; inset: 0; z-index: 12; pointer-events: none; overflow: hidden; }
 .sprig { position: absolute; bottom: -8px; transform-origin: 50% 100%; animation: lavSway var(--sway, 7s) ease-in-out infinite alternate; animation-delay: var(--d, 0s); filter: drop-shadow(0 0 5px rgba(245, 210, 255, .65)) drop-shadow(0 0 14px rgba(200, 140, 235, .45)); opacity: .92; }
