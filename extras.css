@@ -1,6 +1,7 @@
-/* HERO HEAD CLEARANCE (tablet + desktop) */
+/* HERO HEAD CLEARANCE + FULL FIGURE (tablet + desktop) */
 @media (min-width: 701px) {
-  .hero .hero-bg { top: 150px; height: calc(100% - 150px); object-position: center top; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%); mask-image: linear-gradient(to bottom, transparent 0, #000 8%); }
+  .hero { height: auto; min-height: max(100vh, min(calc(56.25vw + 130px), 135vh)); }
+  .hero .hero-bg { top: 130px; height: calc(100% - 130px); object-fit: cover; object-position: center top; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 8%); mask-image: linear-gradient(to bottom, transparent 0, #000 8%); }
 }
 
 /* SWAYING LAVENDER */
