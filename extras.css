@@ -63,3 +63,6 @@
 #about .about-content p, #about .about-content li { text-align: center; }
 #about .about-content ul { max-width: 640px; margin-left: auto; margin-right: auto; }
 #about .about-content .primary-btn { margin-top: 28px; display: inline-block; }
+
+/* HERO LOGO FIX: taller box so the enlarged artwork is not cropped */
+section.hero .hero-content::before { aspect-ratio: 1000 / 700; background-size: 230% auto; background-position: center 42%; margin-bottom: 0; }
