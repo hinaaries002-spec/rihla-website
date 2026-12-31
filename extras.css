@@ -65,7 +65,7 @@
 #about .about-content .primary-btn { margin-top: 28px; display: inline-block; }
 
 /* HERO LOGO + BUTTONS: fixed-width block so the logo is never clipped */
-section.hero .hero-content::before { width: 100%; max-width: none; aspect-ratio: 1000 / 700; background-size: 200% auto; background-position: center; margin: 0 auto 6px; }
+section.hero .hero-content::before { width: 100%; max-width: none; aspect-ratio: 1000 / 700; background-size: contain; background-position: center; margin: 0 auto 6px; }
 section.hero .hero-buttons { justify-content: center; margin-top: 0; }
 @media (min-width: 981px) {
   section.hero .hero-content { left: 27%; top: 50%; width: min(640px, 40vw); max-width: none; transform: translate(-50%, -50%); text-align: center; }
