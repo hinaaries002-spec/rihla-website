@@ -64,5 +64,13 @@
 #about .about-content ul { max-width: 640px; margin-left: auto; margin-right: auto; }
 #about .about-content .primary-btn { margin-top: 28px; display: inline-block; }
 
-/* HERO LOGO FIX: taller box so the enlarged artwork is not cropped */
-section.hero .hero-content::before { aspect-ratio: 1000 / 700; background-size: 230% auto; background-position: center 42%; margin-bottom: 0; }
+/* HERO LOGO + BUTTONS: fixed-width block so the logo is never clipped */
+section.hero .hero-content::before { width: 100%; max-width: none; aspect-ratio: 1000 / 700; background-size: 200% auto; background-position: center; margin: 0 auto 6px; }
+section.hero .hero-buttons { justify-content: center; margin-top: 0; }
+@media (min-width: 981px) {
+  section.hero .hero-content { left: 27%; top: 50%; width: min(640px, 40vw); max-width: none; transform: translate(-50%, -50%); text-align: center; }
+}
+@media (min-width: 701px) and (max-width: 980px) {
+  section.hero .hero-content { width: min(520px, 64vw); max-width: none; text-align: center; }
+  section.hero .hero-buttons { align-items: center; }
+}
