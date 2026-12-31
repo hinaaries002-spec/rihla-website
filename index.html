@@ -26,6 +26,19 @@
 #about.section .about-content { max-width: 780px; }
 #about.section .about-content h2 { font-size: clamp(2.2rem, 3.4vw, 3.4rem); }
 #about.section .about-content p { max-width: 64ch; margin-left: auto; margin-right: auto; }
+
+/* SERVICES: heading left, cards stacked on the right */
+#services .container { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); column-gap: 80px; align-items: center; }
+#services .section-kicker { grid-column: 1; grid-row: 1; align-self: end; }
+#services .section-title { grid-column: 1; grid-row: 2; align-self: start; margin-bottom: 0; }
+#services .services-grid { grid-column: 2; grid-row: 1 / span 2; grid-template-columns: 1fr; gap: 22px; }
+@media (max-width: 980px) {
+  #services .container { display: block; }
+  #services .section-title { margin-bottom: 32px; }
+}
+
+/* HERO LOGO: scale the artwork inside its box */
+section.hero .hero-content::before { background-size: 260% auto; margin-bottom: 8px; }
 </style>
 <link rel="stylesheet" href="extras.css?v=5" />
 </head>
@@ -86,15 +99,15 @@
     <h2 class="section-title" data-aos="fade-up" data-aos-delay="100">Support designed around your journey.</h2>
 
     <div class="services-grid">
-      <div class="service-card" data-aos="fade-up">
+      <div class="service-card" data-aos="fade-left" data-aos-duration="800" data-aos-delay="0">
         <h3>Pregnancy Support</h3>
         <p>Emotional guidance, birth preparation, and nurturing support throughout pregnancy.</p>
       </div>
-      <div class="service-card" data-aos="fade-up" data-aos-delay="120">
+      <div class="service-card" data-aos="fade-left" data-aos-duration="800" data-aos-delay="350">
         <h3>Birth Support</h3>
         <p>Continuous calming presence and practical support during labor and delivery.</p>
       </div>
-      <div class="service-card" data-aos="fade-up" data-aos-delay="240">
+      <div class="service-card" data-aos="fade-left" data-aos-duration="800" data-aos-delay="700">
         <h3>Postpartum Care</h3>
         <p>Gentle recovery support, reassurance, and nurturing care after birth.</p>
       </div>
@@ -227,8 +240,8 @@
       <h2>Begin your motherhood journey with calm support.</h2>
       <p>Available for consultations online and in person across the UAE.</p>
       <div class="hero-buttons center">
-        <a class="primary-btn" href="https://calendly.com/YOUR-LINK" target="_blank" rel="noopener noreferrer">Book Consultation</a>
-        <a class="outline-btn" href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a class="primary-btn" href="https://calendly.com/YOUR-LINK" target="_blank" rel="noopener noreferrer">Book Discovery Call</a>
+        <a class="outline-btn" href="https://wa.me/971509445340?text=Hello%20Minaaz%2C%20I%27d%20like%20to%20enquire%20about%20your%20doula%20support." target="_blank" rel="noopener noreferrer">WhatsApp</a>
       </div>
     </div>
   </div>
@@ -242,13 +255,13 @@
     </div>
     <div class="footer-links">
       <a href="https://instagram.com/YOURHANDLE" target="_blank" rel="noopener noreferrer">Instagram</a>
-      <a href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="https://wa.me/971509445340?text=Hello%20Minaaz%2C%20I%27d%20like%20to%20enquire%20about%20your%20doula%20support." target="_blank" rel="noopener noreferrer">WhatsApp</a>
       <a href="mailto:youremail@example.com">Email</a>
     </div>
   </div>
 </footer>
 
-<a class="whatsapp" href="https://wa.me/YOURNUMBER" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">✦</a>
+<a class="whatsapp" href="https://wa.me/971509445340?text=Hello%20Minaaz%2C%20I%27d%20like%20to%20enquire%20about%20your%20doula%20support." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">✦</a>
 
 <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
 <script src="script.js?v=5"></script>
