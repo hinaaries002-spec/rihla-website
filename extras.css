@@ -86,3 +86,12 @@ section.hero .hero-buttons { justify-content: center; margin-top: 0; }
   section.hero .hero-buttons { flex-direction: row; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 10px; }
   section.hero .hero-buttons .outline-btn { color: #6F4E8B; border-color: rgba(111, 78, 139, .45); background: transparent; backdrop-filter: none; -webkit-backdrop-filter: none; }
 }
+
+/* SERVICES: heading block centred on one line */
+#services .section-kicker, #services .section-title { width: 100%; max-width: none; margin-left: auto; margin-right: auto; justify-self: stretch; text-align: center; }
+
+/* PHONES: small logo above the hero image, solid white buttons */
+@media (max-width: 700px) {
+  section.hero::before { content: ""; display: block; order: -1; position: relative; z-index: 30; width: min(220px, 60%); aspect-ratio: 1000 / 700; margin: 14px auto 0; background: url("rihla-logo.png.png") center / contain no-repeat; }
+  section.hero .hero-buttons .primary-btn, section.hero .hero-buttons .outline-btn { background: #ffffff !important; color: #6F4E8B !important; border: 1px solid rgba(111, 78, 139, .35) !important; box-shadow: 0 6px 18px rgba(90, 50, 120, .12); }
+}
